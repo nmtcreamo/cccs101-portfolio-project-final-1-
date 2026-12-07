@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects — Xedric Pentecostes | CCCS 101 E-Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600&amp;family=Varela+Round&amp;family=Source+Code+Pro:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link sr-only">Skip to main content</a>
+
+  <div class="portfolio-shell">
+    <div class="notebook dot-paper">
+      <!-- Mobile / Tablet Navigation -->
+      <header class="mobile-header">
+        <div class="mobile-header-meta">
+          <span class="label-sm text-muted tracking-wide uppercase">CCCS 101 · E-Portfolio</span>
+          <span class="label-sm">Xedric P.</span>
+        </div>
+        <nav aria-label="Primary navigation" class="mobile-nav">
+          <a href="index.html" class="mobile-tab surface-card">COVER</a>
+          <a href="about.html" class="mobile-tab surface-tertiary">ABOUT</a>
+          <a href="projects.html" class="mobile-tab surface-secondary active" aria-current="page">PROJECTS</a>
+          <a href="domains.html" class="mobile-tab surface-primary-container">DOMAINS</a>
+          <a href="reflections.html" class="mobile-tab surface-secondary">REFLECTIONS</a>
+          <a href="contact.html" class="mobile-tab surface-tertiary">CONTACT</a>
+        </nav>
+      </header>
+
+      <!-- Desktop Notebook Top Margin -->
+      <header class="desktop-header">
+        <p class="body-md">CCCS 101 - INTRO TO COMPUTING</p>
+        <p class="label-sm text-muted uppercase">Page 03 · Artifact Gallery</p>
+      </header>
+
+      <!-- Two-Page Notebook Spread -->
+      <main id="main-content" class="notebook-spread">
+        <!-- Left Notebook Page: Intro + Computational Thinking -->
+        <div class="notebook-page">
+          <div class="row-between">
+            <div class="stack-xs">
+              <h1 class="heading-page">Curated Artifact Gallery</h1>
+              <p class="body-md text-muted">
+                Six selected CCCS 101 artifacts with evidence, context, and lessons learned.
+              </p>
+            </div>
+            <div class="doodle-box doodle-md">
+              <img src="assets/images/doodle-star.png" alt="" width="1600" height="900">
+            </div>
+          </div>
+
+          <!-- Section 1: Computational Thinking -->
+          <section id="computational-thinking" aria-labelledby="ct-heading" class="stack-md">
+            <div class="section-header">
+              <span class="badge surface-secondary">01</span>
+              <h2 id="ct-heading" class="title-lg">Computational Thinking</h2>
+            </div>
+
+            <!-- Artifact 1: Flowchart -->
+            <article class="card surface-card">
+              <header class="stack-xs">
+                <h3 class="title-lg">Scholarship Eligibility Flowchart</h3>
+                <p class="label-sm text-primary">Lab 2 · Flowchart Modeling · Branching Logic</p>
+              </header>
+              <figure class="figure-box">
+                <svg viewBox="0 0 360 190" class="figure-svg" role="img" aria-label="Flowchart checking GWA at most 1.75 and units at least 15 to output Eligible or Needs Review">
+                  <rect x="115" y="6" width="130" height="30" rx="15" fill="#CBB5FF" stroke="#1C1B1A" stroke-width="2"></rect>
+                  <text x="180" y="25" text-anchor="middle" font-family="Fredoka, sans-serif" font-size="12" fill="#1C1B1A">Start: Read GWA, Units</text>
+                  <line x1="180" y1="36" x2="180" y2="54" stroke="#1C1B1A" stroke-width="2"></line>
+                  <polygon points="180,54 252,85 180,116 108,85" fill="#F9D959" stroke="#1C1B1A" stroke-width="2"></polygon>
+                  <text x="180" y="82" text-anchor="middle" font-family="Fredoka, sans-serif" font-size="11" fill="#1C1B1A">GWA &lt;= 1.75</text>
+                  <text x="180" y="96" text-anchor="middle" font-family="Fredoka, sans-serif" font-size="11" fill="#1C1B1A">&amp; Units &gt;= 15?</text>
+                  <line x1="108" y1="85" x2="65" y2="85" stroke="#1C1B1A" stroke-width="2"></line>
+                  <line x1="65" y1="85" x2="65" y2="132" stroke="#1C1B1A" stroke-width="2"></line>
+                  <text x="72" y="78" font-family="Fredoka, sans-serif" font-size="11" fill="#15803D">YES</text>
+                  <rect x="12" y="132" width="110" height="32" rx="6" fill="#B4E3CE" stroke="#1C1B1A" stroke-width="2"></rect>
+                  <text x="67" y="152" text-anchor="middle" font-family="Fredoka, sans-serif" font-size="12" fill="#1C1B1A">Eligible</text>
+                  <line x1="252" y1="85" x2="295" y2="85" stroke="#1C1B1A" stroke-width="2"></line>
+                  <line x1="295" y1="85" x2="295" y2="132" stroke="#1C1B1A" stroke-width="2"></line>
+                  <text x="266" y="78" font-family="Fredoka, sans-serif" font-size="11" fill="#BA1A1A">NO</text>
+                  <rect x="238" y="132" width="110" height="32" rx="6" fill="#FFFFFF" stroke="#1C1B1A" stroke-width="2"></rect>
+                  <text x="293" y="152" text-anchor="middle" font-family="Fredoka, sans-serif" font-size="12" fill="#1C1B1A">Needs Review</text>
+                </svg>
+                <figcaption class="body-md text-muted">
+                  Decision flow separating compound GWA and enrolled-unit thresholds.
+                </figcaption>
+              </figure>
+              <p class="body-md">
+                <strong>What I did:</strong> Decomposed the scholarship rules into input, compound condition, and two output nodes.
+              </p>
+              <p class="body-md text-muted">
+                <strong>What I learned:</strong> Drawing the diamond node first exposed an edge case for students with 1.75 GWA and 12 units.
+              </p>
+            </article>
+
+            <!-- Artifact 2: Pseudocode -->
+            <article class="card surface-card">
+              <header class="stack-xs">
+                <h3 class="title-lg">Binary Search Algorithm</h3>
+                <p class="label-sm text-primary">Lab 2 · Pseudocode · Algorithmic Efficiency</p>
+              </header>
+              <pre class="code-block"><code>FUNCTION binarySearch(list, target):
+  low &lt;- 0
+  high &lt;- LENGTH(list) - 1
+  WHILE low &lt;= high:
+    mid &lt;- FLOOR((low + high) / 2)
+    IF list[mid] == target:
+      RETURN mid
+    ELSE IF list[mid] &lt; target:
+      low &lt;- mid + 1
+    ELSE:
+      high &lt;- mid - 1
+  RETURN -1</code></pre>
+              <p class="body-md">
+                <strong>What I did:</strong> Wrote and hand-traced a binary search routine in structured pseudocode.
+              </p>
+              <p class="body-md text-muted">
+                <strong>What I learned:</strong> Using <code class="inline-code">low &lt;= high</code> ensures the final single-element window is checked before returning -1.
+              </p>
+            </article>
+          </section>
+        </div>
+
+        <!-- Center Spiral Spine (Desktop Only) -->
+        <div class="spiral-spine" aria-hidden="true"></div>
+
+        <!-- Right Notebook Page: Systems & CLI + Networking & Security -->
+        <div class="notebook-page notebook-page--right">
+          <!-- Section 2: Systems & CLI -->
+          <section id="systems-cli" aria-labelledby="systems-heading" class="stack-md">
+            <div class="section-header">
+              <span class="badge surface-tertiary">02</span>
+              <h2 id="systems-heading" class="title-lg">Systems &amp; Command-Line Work</h2>
+            </div>
+
+            <!-- Artifact 3: Two's Complement -->
+            <article class="card surface-card">
+              <header class="stack-xs">
+                <h3 class="title-lg">8-Bit Two&#39;s Complement</h3>
+                <p class="label-sm text-primary">Lab 1 · Data Representation · Binary Arithmetic</p>
+              </header>
+              <figure class="figure-box">
+                <div class="binary-grid">
+                  <div class="bit-cell">+42: 0010 1010</div>
+                  <div class="bit-cell">Invert: 1101 0101</div>
+                  <div class="bit-cell">Add 1: + 0000 0001</div>
+                  <div class="bit-cell bit-cell--result">-42: 1101 0110</div>
+                </div>
+                <figcaption class="body-md text-muted">
+                  Bit inversion and carry addition converting +42 into signed 8-bit two&#39;s complement.
+                </figcaption>
+              </figure>
+              <p class="body-md">
+                <strong>What I did:</strong> Converted signed decimal integers into 8-bit binary and checked overflow rules.
+              </p>
+              <p class="body-md text-muted">
+                <strong>What I learned:</strong> Hardware reuses the same adder circuit for subtraction without a separate sign unit.
+              </p>
+            </article>
+
+            <!-- Artifact 4: CLI & Git -->
+            <article class="card surface-card">
+              <header class="stack-xs">
+                <h3 class="title-lg">Git Repository &amp; CLI Setup</h3>
+                <p class="label-sm text-primary">Lab 4 · Version Control · Bash Terminal</p>
+              </header>
+              <pre class="code-block"><code>$ mkdir -p cccs101-portfolio/css
+$ git init &amp;&amp; git branch -M main
+$ git commit -m "feat: add portfolio shell"
+$ git tag -a v1.0 -m "Release v1.0"</code></pre>
+              <p class="body-md">
+                <strong>What I did:</strong> Initialized the repository from the terminal and practiced conventional commits.
+              </p>
+              <p class="body-md text-muted">
+                <strong>What I learned:</strong> Small, focused commits make it faster to trace which change introduced a CSS layout bug.
+              </p>
+            </article>
+          </section>
+
+          <!-- Section 3: Networking & Security -->
+          <section id="networking-security" aria-labelledby="net-heading" class="stack-md">
+            <div class="section-header">
+              <span class="badge surface-primary-container">03</span>
+              <h2 id="net-heading" class="title-lg">Networking &amp; Security</h2>
+            </div>
+
+            <!-- Artifact 5: Network Topology -->
+            <article class="card surface-card">
+              <header class="stack-xs">
+                <h3 class="title-lg">Home SOHO Network Topology</h3>
+                <p class="label-sm text-primary">Lab 3 · Network Architecture · NAT &amp; DHCP</p>
+              </header>
+              <figure class="figure-box">
+                <svg viewBox="0 0 360 130" class="figure-svg" role="img" aria-label="Diagram showing ISP WAN connected to Router with NAT and DHCP, branching to Laptop and Smartphone on 192.168.1.x">
+                  <rect x="16" y="42" width="84" height="44" rx="8" fill="#F9D959" stroke="#1C1B1A" stroke-width="2"></rect>
+                  <text x="58" y="68" text-anchor="middle" font-family="Fredoka, sans-serif" font-size="12" fill="#1C1B1A">ISP / WAN</text>
+                  <line x1="100" y1="64" x2="136" y2="64" stroke="#1C1B1A" stroke-width="2"></line>
+                  <rect x="136" y="34" width="96" height="60" rx="8" fill="#CBB5FF" stroke="#1C1B1A" stroke-width="2"></rect>
+                  <text x="184" y="59" text-anchor="middle" font-family="Fredoka, sans-serif" font-size="12" fill="#1C1B1A">Router</text>
+                  <text x="184" y="77" text-anchor="middle" font-family="Source Code Pro, monospace" font-size="10" fill="#1C1B1A">192.168.1.1</text>
+                  <line x1="232" y1="49" x2="264" y2="28" stroke="#1C1B1A" stroke-width="2"></line>
+                  <line x1="232" y1="79" x2="264" y2="100" stroke="#1C1B1A" stroke-width="2"></line>
+                  <rect x="264" y="10" width="84" height="36" rx="6" fill="#B4E3CE" stroke="#1C1B1A" stroke-width="2"></rect>
+                  <text x="306" y="32" text-anchor="middle" font-family="Fredoka, sans-serif" font-size="11" fill="#1C1B1A">Laptop .12</text>
+                  <rect x="264" y="82" width="84" height="36" rx="6" fill="#FFFFFF" stroke="#1C1B1A" stroke-width="2"></rect>
+                  <text x="306" y="104" text-anchor="middle" font-family="Fredoka, sans-serif" font-size="11" fill="#1C1B1A">Phone .18</text>
+                </svg>
+                <figcaption class="body-md text-muted">
+                  Logical map of a home router translating one public WAN address across private 192.168.1.0/24 devices.
+                </figcaption>
+              </figure>
+              <p class="body-md">
+                <strong>What I did:</strong> Mapped our household devices, gateway IP, and DNS path using <code class="inline-code">ipconfig</code> and <code class="inline-code">tracert</code>.
+              </p>
+              <p class="body-md text-muted">
+                <strong>What I learned:</strong> NAT lets multiple private devices share one public IPv4 address while blocking unsolicited inbound traffic.
+              </p>
+            </article>
+
+            <!-- Artifact 6: Security Hygiene -->
+            <article class="card surface-card">
+              <header class="stack-xs">
+                <h3 class="title-lg">Account &amp; Phishing Audit</h3>
+                <p class="label-sm text-primary">Lab 3 · Cybersecurity · Authentication</p>
+              </header>
+              <figure class="figure-box">
+                <ul class="stack-xs body-md">
+                  <li>1. Replaced reused passwords with unique 4-word passphrases.</li>
+                  <li>2. Enabled app-based 2FA on GitHub and student email.</li>
+                  <li>3. Verified sender domains before clicking scholarship links.</li>
+                </ul>
+                <figcaption class="body-md text-muted">
+                  Three-step personal security checklist applied to developer accounts.
+                </figcaption>
+              </figure>
+              <p class="body-md">
+                <strong>What I did:</strong> Audited my active developer accounts for password reuse and enabled app-based 2FA.
+              </p>
+              <p class="body-md text-muted">
+                <strong>What I learned:</strong> Lengthy passphrases resist brute-force cracking better than short symbol-heavy passwords.
+              </p>
+            </article>
+          </section>
+        </div>
+      </main>
+
+      <!-- Footer -->
+      <footer class="notebook-footer">
+        <p class="label-sm"><a href="about.html" class="footer-link">&lt;- About</a></p>
+        <p class="body-md">Xedric Angelo B. Pentecostes · CCCS 101</p>
+        <p class="label-sm"><a href="domains.html" class="footer-link">Domains -&gt;</a></p>
+      </footer>
+    </div>
+
+    <!-- Desktop Right-Edge Bookmark Tabs -->
+    <nav aria-label="Notebook page tabs" class="bookmark-tabs">
+      <a href="index.html" class="bookmark-tab surface-paper">
+        <span class="bookmark-tab-label">Cover</span>
+      </a>
+      <a href="about.html" class="bookmark-tab surface-tertiary">
+        <span class="bookmark-tab-label">About</span>
+      </a>
+      <a href="projects.html" aria-current="page" class="bookmark-tab surface-secondary active">
+        <span class="bookmark-tab-label">Projects</span>
+      </a>
+      <a href="domains.html" class="bookmark-tab surface-primary-container">
+        <span class="bookmark-tab-label">Domains</span>
+      </a>
+      <a href="reflections.html" class="bookmark-tab surface-secondary">
+        <span class="bookmark-tab-label">Reflect</span>
+      </a>
+      <a href="contact.html" class="bookmark-tab surface-tertiary">
+        <span class="bookmark-tab-label">Contact</span>
+      </a>
+    </nav>
+  </div>
+
+  <script>
+    document.addEventListener('keydown', function (e) {
+      if (e.target.tagName === 'INPUT' || e.target.tagName === 'TEXTAREA') return;
+      if (e.key === 'ArrowLeft') window.location.href = 'about.html';
+      if (e.key === 'ArrowRight') window.location.href = 'domains.html';
+    });
+  </script>
+</body>
+</html>
